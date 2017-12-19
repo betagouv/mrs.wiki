@@ -7,3 +7,5 @@
 * **PMT** : Prescription Médicale de Transport. Document fourni par un professionnel de santé (médecin libéral, médecin en établissement de santé...). Dans notre produit, il faut le volet 2 uniquement.
 
 * **DAP** : Demande d'Accord Préalable qui vaut PMT. Dans notre produit, il faut le volet 3 uniquement.
+
+* **PN ou liquidation**: service prestations en nature qui traite et saisie la demande.
