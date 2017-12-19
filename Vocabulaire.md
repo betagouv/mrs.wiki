@@ -15,6 +15,6 @@ L'assurée Amélie Martin, mère de famille, a 2 enfants: Pierre a 6 ans et Mila
 
 * **PMT** : Prescription Médicale de Transport. Document fourni par un professionnel de santé (médecin libéral, médecin en établissement de santé...)
 
-* **DAP** :
+* **DAP** : formulaire Demande d'Accord Préalable vaut pour PMT. Ce document est nécessaire pour avion, train, bateau ou plus de 150 km.
 
 * **Ordannncement** ou **ordonnancer**: l'action phase de validation des données saisies avant mise en paiement pour envoyer en paiement à J+1.
