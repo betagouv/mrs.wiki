@@ -1,5 +1,5 @@
 Informations du projet MRS
 
-[[Acronyme|Acronyme]]
+[[Acronymes|Acronymes]]
 
 [[Vocabulaire|Vocabulaire]]
