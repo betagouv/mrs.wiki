@@ -1,14 +1,17 @@
-* **Assuré** : 
+* **Assuré** : Toute personne disposant d'un n° d'identification sécurité sociale, appelé NIR, (personne de plus de 16 ans) et qui cotise au régime général. Cela exclus: les fonctionnaires, les indépendants, les agriculteurs, les marins, ...
+Le remboursement de des soins sont effectués sur son compte bancaire. 
+Un assuré peut se faire rembourser des soins pour lui-même, son conjoint et/ou ses enfants.  
 
-````
-Un enfant...
-````
+`
+Exemple:
+L'assurée Amélie Martin, mère de famille, a 2 enfants: Pierre a 6 ans et Mila a 11 ans. Ils sont bénéficiaires des soins pris en charge par la mère.
+`
 
-* **Bénéficiaire** : 
+* **Bénéficiaire** : un bénéficiaire est une personne rattaché à un assuré.
 
 * **Personne transportée** :
 
-* **NIR** : Numéro...
+* **NIR** : Numéro d'inscription au répertoire.
 
 * **PMT** : Prescription Médicale de Transport. Document fourni par un professionnel de santé (médecin libéral, médecin en établissement de santé...)
 
