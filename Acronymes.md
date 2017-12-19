@@ -1,5 +1,9 @@
-* **NIR** : Numéro...
+* **NIR** : Numéro d'Inscription au Répertoire (= numéro de sécurité social)
+
+`
+1 01 01 31 001 001 + clé sur 2 chiffres calculable
+`
 
 * **PMT** : Prescription Médicale de Transport. Document fourni par un professionnel de santé (médecin libéral, médecin en établissement de santé...)
 
-* **DAP** :
+* **DAP** : Demande d'Accord Préalable
