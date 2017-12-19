@@ -9,6 +9,7 @@
 4. les 2 chiffres suivant: le département de naissance (01->99)
 5. les 3 chiffres suivant: le n° de la commune (000->999)
 6. les 3 chiffres suivant: le rang de naissance dans le mois (0000->999)
+
 `
 Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculable
 `
