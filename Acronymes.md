@@ -1,9 +1,9 @@
 * **NIR** : Numéro d'Inscription au Répertoire (= numéro de sécurité social)
 1.  le premier chiffre: c'est le sexe de l'assuré soit :
-- 1 pour les hommes
-- 2 pour les femmes
-- 7 hommes provisoires
-- 8 femmes provisoires
+    - 1 pour les hommes
+    - 2 pour les femmes
+    - 7 hommes provisoires
+    - 8 femmes provisoires
 2. les 2 chiffres suivant: année de naissance (00->99)
 3. les 2 chiffres suivant: mois de naissance (01->12)
 4. les 2 chiffres suivant: le département de naissance (01->99)
