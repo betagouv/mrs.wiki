@@ -9,7 +9,7 @@ L'assurée Amélie Martin, mère de famille, a 2 enfants: Pierre a 6 ans et Mila
 
 * **Bénéficiaire** : un bénéficiaire est une personne rattaché à un assuré.
 
-* **Personne transportée** :
+* **Personne transportée** : la personne transportée est la personne pour qui une a été 
 
 * **NIR** : Numéro d'inscription au répertoire.
 
