@@ -7,7 +7,7 @@
 2. les 2 chiffres suivant: année de naissance (00->99)
 3. les 2 chiffres suivant: mois de naissance (01->12)
 4. les 2 chiffres suivant: le département de naissance (01->99)
-5. les 3 chiffres suivant: le n° de la commune (000->999)
+5. les 3 chiffres suivant: le n° de la commune de naissance (000->999)
 6. les 3 chiffres suivant: le rang de naissance dans le mois (0000->999)
 
 `
