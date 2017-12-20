@@ -8,10 +8,10 @@
 3. les 2 chiffres suivant: mois de naissance (01->12)
 4. les 2 chiffres suivant: le département de naissance (01->99)
 5. les 3 chiffres suivant: le n° de la commune de naissance (000->999)
-6. les 3 chiffres suivant: le rang de naissance dans le mois (0000->999)
+6. les 3 chiffres suivant: le rang de naissance dans le mois (000->999)
 
 `
-Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculable
+Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est un homme né en janvier 1901 en Haute-Garonne dans la commune 001 et c'est la première naissance dans le mois sur la commune 001.
 `
 
 * **PMT** : Prescription Médicale de Transport. Document fourni par un professionnel de santé (médecin libéral, médecin en établissement de santé...). Dans notre produit, il faut le volet 2 uniquement.
