@@ -21,3 +21,7 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 * **DAP** : Demande d'Accord Préalable qui vaut PMT. Dans notre produit, il faut le volet 3 uniquement.
 
 * **PN ou liquidation**: service prestations en nature qui traite et saisie la demande.
+
+* **VP ou Véhicule Personnel**: Utilisation du Véhicule Personnel ou d'un transport individuel
+
+* **ALD** : **A**ffection de **L**ongue **D**urée signifie que l'assuré est remboursé à 100% des frais engagés.
