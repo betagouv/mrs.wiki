@@ -22,6 +22,8 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 
 * **PN ou liquidation**: service prestations en nature qui traite et saisie la demande.
 
-* **VP ou Véhicule Personnel**: Utilisation du Véhicule Personnel ou d'un transport individuel
+* **VP ou Véhicule Personnel**: Utilisation du Véhicule Personnel ou d'un transport individuel (voiture, train, métro, tramway, bus, avion et bateau)
 
 * **ALD** : **A**ffection de **L**ongue **D**urée signifie que l'assuré est remboursé à 100% des frais engagés.
+
+* **PJ** : **p**ièces **j**ustificatives avec une liste pour exemple (pmt ou dap, ticket metro/ peage, billets avion...)
