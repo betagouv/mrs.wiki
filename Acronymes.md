@@ -2,10 +2,10 @@
 1.  le premier chiffre: c'est le sexe de l'assuré soit :
     - 1 pour les hommes
     - 2 pour les femmes
-    - 5 pour les hommes migrants
-    - 6 pour les femmes migrantes
-    - 7 hommes provisoires lunaires
-    - 8 femmes provisoires lunaires
+    - 5 pour les hommes en cours de changement d'organisme
+    - 6 pour les femmes en cours de changement d'organisme
+    - 7 n° provisoires pour les hommes
+    - 8 n° provisoires pour les femmes
 2. les 2 chiffres suivant: année de naissance (00->99)
 3. les 2 chiffres suivant: mois de naissance (01->12)
 4. les 2 chiffres suivant: le département de naissance (01->99)
