@@ -31,3 +31,5 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 * **DAM** : **D**élégué de l'**A**ssurance **M**aladie, agent chargé de promouvoir les actions de la CPAM auprès des PS.
 
 * **MG** : **M**édecin **G**énéraliste
+
+* **PS** : **P**rofessionnel de **S**anté
