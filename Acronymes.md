@@ -27,3 +27,7 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 * **ALD** : **A**ffection de **L**ongue **D**urée signifie que l'assuré est remboursé à 100% des frais engagés.
 
 * **PJ** : **p**ièces **j**ustificatives avec une liste pour exemple (pmt ou dap, ticket metro/ peage, billets avion...)
+
+* **DAM** : **D**élégué de l'**A**ssurance **M**aladie, agent chargé de promouvoir les actions de la CPAM auprès des PS.
+
+* **MG** : **M**édecin **G**énéraliste
