@@ -18,7 +18,7 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 
 * **PMT** : Prescription Médicale de Transport. Document fourni par un professionnel de santé (médecin libéral, médecin en établissement de santé...). Dans notre produit, il faut le volet 2 uniquement.
 
-* **DAP** : Demande d'Accord Préalable qui vaut PMT. Dans notre produit, il faut le volet 3 uniquement.
+* **DAP** : Demande d'Accord Préalable qui vaut PMT. Dans notre produit, il faut le volet 3 uniquement. Le formulaire Demande d'Accord Préalable vaut pour PMT. Ce document est nécessaire pour avion, train, bateau ou véhicule personnel de plus de 150 km aller (300 km aller-retour) ou transport en série.
 
 * **PN ou liquidation**: service prestations en nature qui traite et saisie la demande.
 
