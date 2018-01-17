@@ -33,3 +33,9 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 * **MG** : **M**édecin **G**énéraliste
 
 * **PS** : **P**rofessionnel de **S**anté
+
+* **TAP** : **T**ransport **A**ssis **P**rofessionalisé c'est à dire véhicule sanitaire léger ou taxi conventionné
+
+* **VSL** : **V**éhicule **S**anitaire **L**éger
+
+* **AT/MP** : **A**ccident du **t**ravail / **M**aladie **P**rofesionnelle
