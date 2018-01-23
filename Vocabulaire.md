@@ -7,7 +7,7 @@ Exemple:
 L'assurée Amélie Martin, mère de famille, a 2 enfants: Pierre a 6 ans et Mila a 11 ans. Ils sont bénéficiaires des soins pris en charge par la mère.
 `
 
-* **Bénéficiaire** : un bénéficiaire est une personne rattachée à un assuré.
+* **Bénéficiaire** : un bénéficiaire est un ayant droit mineur, rattaché à un assuré.
 
 * **Personne transportée** : la personne transportée est la personne pour qui la prescription de transports a été établie (PMT ou DAP). 
 
