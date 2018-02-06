@@ -11,7 +11,7 @@ L'assurée Amélie Martin, mère de famille, a 2 enfants: Pierre a 6 ans et Mila
 
 * **Personne transportée** : la personne transportée est la personne pour qui la prescription de transports a été établie (PMT ou DAP). 
 
-* **NIR** : Numéro d'Inscription au Répertoire (= numéro de sécurité social)
+* **[NIR](#NIR)** : Numéro d'Inscription au Répertoire (= numéro de sécurité social)
 1.  le premier chiffre: c'est le sexe de l'assuré soit :
     - 1 pour les hommes
     - 2 pour les femmes
@@ -59,7 +59,7 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 
 * **Transport en série** : c'est un transport de plus de 50 km aller répété 4 fois sur une période de 2 mois. Cela nécessite une DAP.
 
-* **[Numéro FINESS](#numéro-FINESS)** : numéro unique d'un établissement de santé. Sur 9 caractères, dont les 2 premiers correspondent au département d'implantation. Il commence par 31 pour la Haute-Garonne.
+* **[Numéro FINESS](#Numéro-FINESS)** : numéro unique d'un établissement de santé. Sur 9 caractères, dont les 2 premiers correspondent au département d'implantation. Il commence par 31 pour la Haute-Garonne.
 Pour tous les départements d'outre-mer, les deux premiers caractères sont 97 et le quatrième caractère, dans ce cas précise le département 1 Guadeloupe, 2 Martinique, 3 Guyane et 4 Réunion. Pour Saint Pierre et Miquelon les deux premiers caractères sont 97 et le quatrième caractère est le 5. Pour Mayotte, les deux premiers caractères sont 98.
 
-* **Numéro RPPS** : identifiant unique, pérenne et partagé d'un professionnel de santé attribué par le RPPS. Le RPPS étant le **R**épertoire **P**artagé des **P**rofessionnels de **S**anté.
+* **[Numéro RPPS](#Numéro-RPPS)** : identifiant unique, pérenne et partagé d'un professionnel de santé attribué par le RPPS. Le RPPS étant le **R**épertoire **P**artagé des **P**rofessionnels de **S**anté.
