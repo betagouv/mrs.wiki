@@ -1,0 +1,4 @@
+Cette page détaille les informations pour intégrer le formulaire MRS sur un site tiers d'un établissement de santé (intranet, espace patient...).
+
+Pré-requis :
+ - avoir un numéro FINESS
