@@ -2,3 +2,5 @@ Cette page détaille les informations pour intégrer le formulaire MRS sur un si
 
 Pré-requis :
  - avoir un numéro FINESS
+
+<iframe href="https://www.mrs.beta.gouv.fr/mrsrequest/wizard/?institution=123123123123&first_name=L%20aoeu&last_name=Maoeu&birth_date=2017-01-01&email=aoeu@oaeu.com" />
