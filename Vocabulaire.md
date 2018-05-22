@@ -64,4 +64,4 @@ Pour tous les départements d'outre-mer, les deux premiers caractères sont 97 e
 
 * **[Numéro RPPS](#Numéro-RPPS)** : identifiant unique, pérenne et partagé d'un professionnel de santé attribué par le RPPS. Le RPPS étant le **R**épertoire **P**artagé des **P**rofessionnels de **S**anté.
 
-* **Flux des nouveaux utilisateurs** : Assurés n'ayant eu aucun remboursement de transport (quel qu'il soit) sur les deux ans et le trimestre en cours et présentant une première demande de remboursement sur la période de requête statistique.
+* **Flux des nouveaux utilisateurs** : Assurés n'ayant eu aucun remboursement de transport (quel qu'il soit) sur les deux ans et trimestre en cours écoulés et présentant une première demande de remboursement sur la période de requête statistique.
