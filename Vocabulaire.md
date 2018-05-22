@@ -63,3 +63,5 @@ Exemple: 1 01 01 31 001 001 + clé sur 2 chiffres calculables signifie que c'est
 Pour tous les départements d'outre-mer, les deux premiers caractères sont 97 et le quatrième caractère, dans ce cas précise le département 1 Guadeloupe, 2 Martinique, 3 Guyane et 4 Réunion. Pour Saint Pierre et Miquelon les deux premiers caractères sont 97 et le quatrième caractère est le 5. Pour Mayotte, les deux premiers caractères sont 98.
 
 * **[Numéro RPPS](#Numéro-RPPS)** : identifiant unique, pérenne et partagé d'un professionnel de santé attribué par le RPPS. Le RPPS étant le **R**épertoire **P**artagé des **P**rofessionnels de **S**anté.
+
+* **Flux des nouveaux utilisateurs** : Assurés n'ayant eu aucun remboursement de transport (quel qu'il soit) sur les deux ans et le trimestre en cours et présentant une première demande de remboursement sur la période de requête statistique.
