@@ -64,4 +64,6 @@ Pour tous les départements d'outre-mer, les deux premiers caractères sont 97 e
 
 * **[Numéro RPPS](#Numéro-RPPS)** : identifiant unique, pérenne et partagé d'un professionnel de santé attribué par le RPPS. Le RPPS étant le **R**épertoire **P**artagé des **P**rofessionnels de **S**anté.
 
+* **Numéro ADELI** : ADELI signifie **A**utomatisation **DE**s **LI**stes. C’est un système d’information national sur les professionnels relevant du code de la santé publique, du code de l’action sociale. Un numéro ADELI est attribué à tous les praticiens salariés ou libéraux et leur sert de numéro de référence. Le numéro ADELI figure sur la Carte de professionnel de santé (CPS) pour des professionnels relevant du code de la santé publique.
+
 * **Flux des nouveaux utilisateurs** : Assurés n'ayant eu aucun remboursement de transport (quel qu'il soit) sur les deux ans et trimestre en cours écoulés et présentant une première demande de remboursement sur la période de requête statistique.
