@@ -1,4 +1,2 @@
-Cette page détaille les informations pour intégrer le formulaire MRS sur un site tiers d'un établissement de santé (intranet, espace patient...).
-
-Pré-requis :
- - avoir un numéro FINESS
+La documentation technique est disponnible sur ce site http://mrs.readthedocs.io
+Mais le glossaire est partiellement sur le wiki, partiellement sur le site (cf #260)
