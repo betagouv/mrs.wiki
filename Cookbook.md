@@ -4,6 +4,8 @@ Des recettes et explications pour les développeurs.
 
 Exemple de manips pour débugger la pipeline. Comment voir ce qui a été déployé, etc. Il nous est arrivé de commiter sur une branche sans voir nos changements sur notre staging. Comment enquêter alors ?
 
+<!-- https://github.com/betagouv/mrs/issues/624 -->
+
 D'abord, se connecter sur le serveur de staging.
 Pour voir le commit déployé, utiliser la commande `mrs env`, et `mrs-username` chez vous:
 
