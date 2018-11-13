@@ -1,4 +1,4 @@
-# Liste des participants :
+# Liste des participants
 
 * CPAM09 :
 * CPAM11 : 3 personnes (Laurence B., Stéphanie M., Patricia P.)
