@@ -34,7 +34,7 @@ Les techniciens en charge de la relation client ou du contrôle ont accès à l�
 Un profil statistique permet d’alimenter et consulter les statistiques.
 
 
-3-	Différents profils : 
+# 3-	Différents profils : 
 
 Il existe 4 types de profils pour le portail MRS :
 
@@ -43,7 +43,7 @@ b.	Le profil liquidateur : il permet de valider, rejeter  ou modifier (NIR et da
 c.	Le profil Statistiques : Il permet d’effectuer l’import /export des données statistiques et de consulter les statistique de suivi MRS.
 d.	Le profil Relation client : il permet de consulter l’ensemble des demandes, dont l’historique de traitement (déclaration initiale de l’assurée, suivi des étapes de traitement, motif du rejet et mail adressé à l’assuré(e), date de paiement et montant remboursé)
 
-4-	Liquidation des dossiers MRS : 
+# 4-	Liquidation des dossiers MRS : 
 
 Le portail MRS liquidation est accessible depuis le lien suivant : https://www.mrs.beta.gouv.fr/admin
 
@@ -54,7 +54,7 @@ La page d’accueil reprend les demandes en cours de liquidation (voir validatio
 
  
  
-5-	Traitement des demandes des assurés :
+# 5-	Traitement des demandes des assurés :
 
 1-Sélectionner les dossiers en attente de traitement initial (dossiers soumis)
 
@@ -76,13 +76,13 @@ Les éléments nécessaires à l’étude du dossier apparaissent
 logigramme d’aide à la décision des dossiers reçu sur MRS
 
 
-a.	la demande est conforme : liquider la demande sous Progrès (avec code facture MRS) puis changer le dossier de statut à « en cours de validation ». Pour cela cliquer sur le bouton action (rond rouge de menu, en bas à droite de la page) et cliquer sur le statut en cours de liquidation.
+### a.	la demande est conforme : liquider la demande sous Progrès (avec code facture MRS) puis changer le dossier de statut à « en cours de validation ». Pour cela cliquer sur le bouton action (rond rouge de menu, en bas à droite de la page) et cliquer sur le statut en cours de liquidation.
 
  
 
  
 
-b.	demande est recevable mais NIR ou la date de naissance est erroné :
+### b.	demande est recevable mais NIR ou la date de naissance est erroné :
 
 Cliquer sur le bouton action (en bas à droite) et sélectionner Modifier.
 
@@ -112,7 +112,7 @@ Choisir le mail correspondant à la situation et cliquer sur « contacter » pou
 
 Tous les modèles de mail sont modifiables. La bibliothèque de mails disponibles est mise à jour régulièrement sur l’extranet MRS.
 
-c.	Km erroné ou date de transports déjà sollicité : 
+### c.	Km erroné ou date de transports déjà sollicité : 
 
 Au choix vous pouvez rejeter la demande (voir ci-après demande non conforme) ou effectué un règlement partiel. 
 
@@ -120,7 +120,7 @@ Pour le règlement partiel, il convient de recalculer le montant du avant de liq
 
 Le dossier est ensuite liquidé comme les dossiers conformes.
 
-d.	Demande non conforme : rejeter le dossier. Pour cela, cliquer sur le bouton action (rond rouge de menu en bas à droite de la page) et cliquer sur Rejeter. Puis choisir le type de courriel correspondant au motif du rejet.
+### d.	Demande non conforme : rejeter le dossier. Pour cela, cliquer sur le bouton action (rond rouge de menu en bas à droite de la page) et cliquer sur Rejeter. Puis choisir le type de courriel correspondant au motif du rejet.
 
  
 
@@ -128,7 +128,7 @@ Si aucun motif ne correspond au rejet, choisir le courrier : « rejet en motif l
 Chaque courrier peut être modifié avant envoi. Une fois le courrier adapté au motif du rejet, valider le courriel en cliquant sur rejeter. Le mail est automatiquement envoyé à l’assuré. Ce mail est consultable depuis l’interface de demande (voir point 8).
 
  
-7-	Ordonnancement des demandes :
+# 7-	Ordonnancement des demandes :
 
 Lors de l’ordonnancement, il est nécessaire de revenir sur MRS pour indiquer à l’assuré si son dossier a été traité ou rejeté.
 
@@ -164,7 +164,7 @@ Pour les demandes antérieures au 9 septembre 2018, seul le motif du rejet est d
 
 
 
-9-	Recherche d’un dossier :
+# 9-	Recherche d’un dossier :
 Une recherche peut être effectuée par numéro de demande, NIR, nom de l’assuré. Pour cela, il suffit d’aller sur le module demande puis de saisir dans la rubrique « rechercher » le numéro de demande,  le NIR ou le nom de l’assuré.
 
  
