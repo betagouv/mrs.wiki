@@ -155,7 +155,8 @@ Vous pouvez également valider l’ensemble des dossiers en cochant l’ensemble
 3 Rejet d’un dossier suite à l’ordonnancement :
 
 Sélectionner « détail » dans le bouton action. Le dossier de l’assuré s’ouvre, puis cliquer à nouveau dans le bouton action (rond rouge en bas à droite) puis rejeter. 
-8-	Affichage du courrier de rejet adressé à l’assuré:
+
+# 8-	Affichage du courrier de rejet adressé à l’assuré:
 
 Pour les demandes postérieures à la demande 201809100000 (soit après le 9 septembre 2018), le contenu des courriers de rejet adressé aux assurés sont consultables en cliquant sur le motif du rejet (surligné en jaune ci-après)
  
