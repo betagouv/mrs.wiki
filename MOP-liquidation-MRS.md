@@ -76,13 +76,14 @@ Les éléments nécessaires à l’étude du dossier apparaissent
 logigramme d’aide à la décision des dossiers reçu sur MRS
 
 
-### a.	la demande est conforme : liquider la demande sous Progrès (avec code facture MRS) puis changer le dossier de statut à « en cours de validation ». Pour cela cliquer sur le bouton action (rond rouge de menu, en bas à droite de la page) et cliquer sur le statut en cours de liquidation.
+ ## a.	la demande est conforme : 
+liquider la demande sous Progrès (avec code facture MRS) puis changer le dossier de statut à « en cours de validation ». Pour cela cliquer sur le bouton action (rond rouge de menu, en bas à droite de la page) et cliquer sur le statut en cours de liquidation.
 
  
 
  
 
-### b.	demande est recevable mais NIR ou la date de naissance est erroné :
+## b.	demande est recevable mais NIR ou la date de naissance est erroné :
 
 Cliquer sur le bouton action (en bas à droite) et sélectionner Modifier.
 
@@ -112,7 +113,7 @@ Choisir le mail correspondant à la situation et cliquer sur « contacter » pou
 
 Tous les modèles de mail sont modifiables. La bibliothèque de mails disponibles est mise à jour régulièrement sur l’extranet MRS.
 
-### c.	Km erroné ou date de transports déjà sollicité : 
+## c.	Km erroné ou date de transports déjà sollicité : 
 
 Au choix vous pouvez rejeter la demande (voir ci-après demande non conforme) ou effectué un règlement partiel. 
 
@@ -120,7 +121,8 @@ Pour le règlement partiel, il convient de recalculer le montant du avant de liq
 
 Le dossier est ensuite liquidé comme les dossiers conformes.
 
-### d.	Demande non conforme : rejeter le dossier. Pour cela, cliquer sur le bouton action (rond rouge de menu en bas à droite de la page) et cliquer sur Rejeter. Puis choisir le type de courriel correspondant au motif du rejet.
+## d.	Demande non conforme : 
+rejeter le dossier. Pour cela, cliquer sur le bouton action (rond rouge de menu en bas à droite de la page) et cliquer sur Rejeter. Puis choisir le type de courriel correspondant au motif du rejet.
 
  
 
