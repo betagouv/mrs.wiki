@@ -1,5 +1,5 @@
 
-# 1-	Finalité :+1: 
+# 1-	Finalité :
 
 La prise en charge des frais de transports est subordonnée à la présentation par l’assuré d’une prescription médicale :
 -	attestant que l’état de santé du malade justifie l’usage du moyen de transport prescrit
@@ -38,10 +38,13 @@ Un profil statistique permet d’alimenter et consulter les statistiques.
 
 Il existe 4 types de profils pour le portail MRS :
 
-a.	Le profil administrateur : il permet de créer, modifier, activer ou désactiver un organisme, un profil utilisateur, les mails pré enregistrés. Il a de surcroit la même autorisation de traitement que les profils liquidateurs, statistiques et relation client.
-b.	Le profil liquidateur : il permet de valider, rejeter  ou modifier (NIR et date de naissance) une demande MRS pour la caisse de rattachement de son utilisateur.
-c.	Le profil Statistiques : Il permet d’effectuer l’import /export des données statistiques et de consulter les statistique de suivi MRS.
-d.	Le profil Relation client : il permet de consulter l’ensemble des demandes, dont l’historique de traitement (déclaration initiale de l’assurée, suivi des étapes de traitement, motif du rejet et mail adressé à l’assuré(e), date de paiement et montant remboursé)
+**profil administrateur**: il permet de créer, modifier, activer ou désactiver un organisme, un profil utilisateur, les mails pré enregistrés. Il a de surcroit la même autorisation de traitement que les profils liquidateurs, statistiques et relation client.
+
+**profil liquidateur** : il permet de valider, rejeter  ou modifier (NIR et date de naissance) une demande MRS pour la caisse de rattachement de son utilisateur.
+
+**profil Statistiques** : Il permet d’effectuer l’import /export des données statistiques et de consulter les statistique de suivi MRS.
+
+**profil Relation client** : il permet de consulter l’ensemble des demandes, dont l’historique de traitement (déclaration initiale de l’assurée, suivi des étapes de traitement, motif du rejet et mail adressé à l’assuré(e), date de paiement et montant remboursé)
 
 # 4-	Liquidation des dossiers MRS : 
 
@@ -113,7 +116,7 @@ Choisir le mail correspondant à la situation et cliquer sur « contacter » pou
 
 Tous les modèles de mail sont modifiables. La bibliothèque de mails disponibles est mise à jour régulièrement sur l’extranet MRS.
 
-## c.	Km erroné ou date de transports déjà sollicité : 
+## c.	Déclaration de kilométrage erroné ou date de transport déjà sollicité : 
 
 Au choix vous pouvez rejeter la demande (voir ci-après demande non conforme) ou effectué un règlement partiel. 
 
