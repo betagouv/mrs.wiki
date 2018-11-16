@@ -34,7 +34,7 @@ Les techniciens en charge de la relation client ou du contrôle ont accès à l�
 Un profil statistique permet d’alimenter et consulter les statistiques.
 
 
-# 3-	Différents profils : 
+# 3-	Profils MRS : 
 
 Il existe 4 types de profils pour le portail MRS :
 
@@ -55,8 +55,6 @@ La connexion se fait à partir de la saisie du Nom utilisateur et du mot de pass
 
 La page d’accueil reprend les demandes en cours de liquidation (voir validation post ordonnancement)
 
- 
- 
 # 5-	Traitement des demandes des assurés :
 
 1-Sélectionner les dossiers en attente de traitement initial (dossiers soumis)
@@ -66,11 +64,10 @@ La page d’accueil reprend les demandes en cours de liquidation (voir validatio
  
 3-Sélectionner une demande en cliquant sur la loupe
 
- ,
+
 Les éléments nécessaires à l’étude du dossier apparaissent
 
  
-
 4- Ouvrir les pièces jointes (PMT, justificatifs attachés) en cliquant sur le lien en bleu (s’il ne fonctionne pas faire ctrl + clic droit ou clic droit puis Ouvrir dans une nouvelle fenêtre).
 
 6-	Etude et traitement de la demande de prise en charge :
